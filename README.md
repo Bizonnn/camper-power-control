@@ -20,9 +20,9 @@ Preview locally with `python3 -m http.server 8080 --bind 127.0.0.1`, then open h
 
 ## Release accuracy
 
-Content was checked against the pre-release iOS source for `com.camperpower.control`, version 0.9.2 (12), on 7 December 2026. It supports BLE, eight channels and controller-supplied channel names. Wi-Fi is not implemented. The planned App Store version is 1.0; do not describe it as released until publication is verified.
+Content was checked against the pre-release iOS source for `com.camperpower.control`, version 1.0 (14), on 7 December 2026. It supports BLE, eight channels and controller-supplied channel names. Wi-Fi is not implemented. The planned App Store version is 1.0; do not describe it as released until publication is verified.
 
-Keep the App Store status as “Coming soon” until the app is publicly available. Only then add its verified App Store link and an appropriate download badge. Recheck app permissions, dependencies, storage, networking and this policy whenever the code changes. The current app UI uses Russian labels; the English support page includes the actual labels.
+Keep the App Store status as “Coming soon” until the app is publicly available. Only then add its verified App Store link and an appropriate download badge. Recheck app permissions, dependencies, storage, networking and this policy whenever the code changes. The app supports English and Russian; the support page includes both labels.
 
 Public support and privacy contact: victron.expert@gmail.com (confirmed by the developer). Keep this address consistent on the Support and Privacy pages.
 
