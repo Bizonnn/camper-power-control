@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Control eight camper power channels from your iPhone over Bluetooth. Built for Camper Power Board R5 and a compatible Waveshare ESP32-S3 controller.">
+
+  <title>Camper Power Control — Smart RV Electrical Control</title>
+  <link rel="canonical" href="https://bizonnn.github.io/camper-power-control/">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Camper Power Control — Smart RV Electrical Control">
+  <meta property="og:description" content="Control eight camper power channels from your iPhone over Bluetooth. Built for Camper Power Board R5 and a compatible Waveshare ESP32-S3 controller.">
+  <meta property="og:url" content="https://bizonnn.github.io/camper-power-control/">
+  <meta property="og:image" content="https://bizonnn.github.io/camper-power-control/assets/app-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="Camper Power Control home">
+        <img src="assets/app-icon.png" width="40" height="40" alt="">
+        <span>Camper Power <span class="brand-control">Control</span></span>
+      </a>
+      <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a></nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" hidden aria-label="Switch to dark theme">Dark theme</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Smart RV Electrical Control</p>
+        <h1 id="hero-title">Your camper.<br><span>Your control.</span></h1>
+        <p class="hero-description">Meet Camper Power Control. Switch your camper’s lights, water pump and other connected equipment from your iPhone.</p>
+        <div class="hero-actions"><span class="coming-soon">Coming soon on the App Store</span><a class="text-link" href="support.html">Connection guide</a></div>
+        <p class="hero-note">For iPhone · iOS 18 or later · Compatible hardware required</p>
+      </div>
+      <div class="brand-panel">
+        <img class="hero-icon" src="assets/app-icon.png" width="280" height="280" alt="Camper Power app icon: white CP lettering with a turquoise lightning bolt">
+        <p class="panel-title">Camper Power Control</p>
+        <p class="panel-subtitle">A closer connection to your camper.</p>
+        <div class="panel-specs"><span>8 channels</span><span>Bluetooth LE</span><span>Local control</span></div>
+      </div>
+    </section>
+
+    <section class="feature-section wrap" aria-labelledby="features-title">
+      <div class="section-heading"><p class="eyebrow">Everyday essentials</p><h2 id="features-title">The controls you need.<br>Right where you are.</h2></div>
+      <div class="feature-grid">
+        <article><span class="feature-symbol" aria-hidden="true">8</span><h3>Eight independent channels</h3><p>Switch each connected circuit individually and view the on/off state reported by your power board.</p></article>
+        <article><svg class="feature-symbol" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m10 9 14 14-8 6V3l8 6-14 14"/></svg><h3>Connect with Bluetooth</h3><p>Pair directly with your compatible Waveshare controller. Camper control needs no internet connection or account.</p></article>
+        <article><svg class="feature-symbol" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 8h20M6 16h20M6 24h13"/><circle cx="10" cy="8" r="3" fill="var(--surface)"/><circle cx="22" cy="16" r="3" fill="var(--surface)"/></svg><h3>Your channel names</h3><p>Edit names on the Waveshare controller. The app loads them when you reconnect and keeps a local copy.</p></article>
+      </div>
+    </section>
+
+    <section class="hardware-section" aria-labelledby="hardware-title"><div class="wrap hardware-layout">
+      <div><p class="eyebrow">Made for your setup</p><h2 id="hardware-title">One connected<br>electrical system.</h2><p class="section-intro">Designed for Camper Power Board R5 with a Waveshare ESP32-S3 controller running compatible Camper firmware.</p><a class="text-link" href="support.html#requirements">Check compatibility</a></div>
+      <div class="connection-diagram" role="img" aria-label="Your iPhone connects over Bluetooth LE to a Waveshare ESP32-S3 controller, which connects over RS-485 to Camper Power Board R5.">
+        <div class="diagram-node"><span class="node-label">Your iPhone</span><span>Camper Power Control</span></div>
+        <div class="diagram-link"><span>Bluetooth LE</span></div>
+        <div class="diagram-node"><span class="node-label">Waveshare ESP32-S3</span><span>Compatible Camper firmware</span></div>
+        <div class="diagram-link"><span>RS-485</span></div>
+        <div class="diagram-node"><span class="node-label">Camper Power Board R5</span><span>8 independent power channels</span></div>
+      </div>
+    </div></section>
+
+    <section class="wrap reassurance" aria-labelledby="local-title">
+      <div><p class="eyebrow">Designed around local control</p><h2 id="local-title">Your settings stay close.</h2><p>The app stores your selected controller, channel names and appearance preference on your iPhone. It has no advertising, analytics SDKs or developer-operated cloud service.</p><a class="text-link" href="privacy.html">Read the Privacy Policy</a></div>
+      <aside class="release-note"><h3>Before you connect</h3><p>The current pre-release app uses Bluetooth only. Wi-Fi control is not available. Keep the app open while controlling equipment.</p><p>Compatible equipment must already be installed and configured. The app does not replace the controller’s own operating and safety instructions.</p></aside>
+    </section>
+    <section class="wrap help-strip"><div><h2>A little help getting connected?</h2><p>Pairing steps, compatibility and connection troubleshooting.</p></div><a class="button" href="support.html">Visit Support</a></section>
+</main>
+  <footer class="site-footer wrap">
+    <div><strong>Camper Power Control</strong><p>By Oleksandr Brezytskyi</p></div>
+    <nav aria-label="Footer navigation"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a></nav>
+    <p class="copyright">© 2026 Oleksandr Brezytskyi</p>
+  </footer>
+</body>
+</html>
