@@ -24,6 +24,6 @@ Content was checked against the pre-release iOS source for `com.camperpower.cont
 
 Keep the App Store status as “Coming soon” until the app is publicly available. Only then add its verified App Store link and an appropriate download badge. Recheck app permissions, dependencies, storage, networking and this policy whenever the code changes. The app supports English and Russian; the support page includes both labels.
 
-Public support and privacy contact: victron.expert@gmail.com (confirmed by the developer). Keep this address consistent on the Support and Privacy pages.
+Support and privacy requests: https://github.com/Bizonnn/camper-power-control/issues. Issues are public and require a GitHub account to post. Do not publish personal email addresses or mailto links in this repository or on the website; direct visitors to the Support page and ask them not to post personal information.
 
 This repository is for the public website only. Never add iOS source, ESP32 firmware, PCB files, certificates, credentials, tokens or private keys.
